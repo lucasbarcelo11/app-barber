@@ -1,6 +1,7 @@
 import Inicio from "./components/Inicio"
 import Header from "./components/Header"
 import Contacto from "./components/Contacto"
+import Ubicacion from "./components/Ubicacion"
 
 function App() {
 
@@ -9,6 +10,7 @@ function App() {
       <Inicio/>
       <Header/>
       <Contacto/>
+      <Ubicacion/>
     </div>
   )
 }
