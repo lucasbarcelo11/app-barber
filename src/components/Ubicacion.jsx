@@ -2,7 +2,7 @@ import React from 'react'
 
 const Ubicacion = () => {
   return (
-    <div className="flex flex-col items-center justify-center text-center px-6 py-16 md:py-24 bg-gradient-to-br from-slate-900 via-slate-800 to-black">
+    <div id="ubicacion" className="flex flex-col items-center justify-center text-center px-6 py-16 md:py-24 bg-gradient-to-br from-slate-900 via-slate-800 to-black">
       
       {/* Título */}
       <h1 className="text-3xl sm:text-4xl md:text-5xl font-extrabold text-white max-w-2xl leading-tight">
